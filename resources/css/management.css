@@ -1,0 +1,1093 @@
+/* Área de gestão: cores e medidas partilhadas, próximas do protótipo aprovado. */
+.management-body {
+    --management-ink: #172a3e;
+    --management-muted: #6a7e9c;
+    --management-line: #dce5ef;
+    --management-green: #207d73;
+    margin: 0;
+    background: #f5f7fa;
+    color: var(--management-ink);
+    font: 14px/1.5 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+.management-body [x-cloak] {
+    display: none !important;
+}
+
+.management-shell {
+    min-height: 100dvh;
+    display: flex;
+}
+
+.management-sidebar {
+    width: 246px;
+    flex-shrink: 0;
+    background: #172d42;
+    color: #e0e8f1;
+    display: flex;
+    flex-direction: column;
+    padding: 28px 16px;
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 20;
+}
+
+.management-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 21px;
+    text-decoration: none;
+    padding: 0 8px;
+    margin-bottom: 60px;
+}
+
+.management-icon {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.management-nav-heading {
+    text-transform: uppercase;
+    letter-spacing: .13em;
+    color: #9cabbc;
+    font-size: 11px;
+    padding: 0 12px;
+    margin: 0 0 14px;
+}
+
+.management-nav > a {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    min-height: 46px;
+    padding: 11px 12px;
+    margin: 5px 0;
+    color: inherit;
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+.management-nav > a:hover {
+    background: #263f56;
+}
+
+.management-nav > a.is-current {
+    background: #304d67;
+    color: #fff;
+    font-weight: 600;
+}
+
+.management-account {
+    margin-top: auto;
+    padding: 32px 12px 0;
+    display: grid;
+    gap: 12px;
+    font-size: 12px;
+    color: #b5c5d5;
+}
+
+.management-account-name {
+    color: #fff;
+    overflow-wrap: anywhere;
+    font-weight: 600;
+}
+
+.management-account a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.management-account button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.management-workspace {
+    margin-left: 246px;
+    flex: 1;
+    min-width: 0;
+}
+
+.management-topbar {
+    height: 76px;
+    padding: 0 40px;
+    background: #fff;
+    border-bottom: 1px solid var(--management-line);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--management-muted);
+}
+
+.management-topbar-label {
+    margin-left: auto;
+    font-size: 12px;
+}
+
+.management-content {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 36px 40px 64px;
+}
+
+.management-page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 26px;
+}
+
+.management-page-heading h1 {
+    margin: 0 0 4px;
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: -.035em;
+    color: #121b23;
+    overflow-wrap: anywhere;
+}
+
+.management-page-heading p {
+    margin: 0;
+    color: var(--management-muted);
+}
+
+.management-button {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 9px 16px;
+    border: 1px solid var(--management-line);
+    border-radius: 7px;
+    background: #fff;
+    color: var(--management-ink);
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.management-button:hover {
+    background: #edf2f7;
+}
+
+.management-button.is-primary {
+    background: var(--management-green);
+    color: #fff;
+    border-color: var(--management-green);
+}
+
+.management-button.is-primary:hover {
+    background: #17675f;
+}
+
+.management-button:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+.management-body :is(a, button, input, select, textarea):focus-visible {
+    outline: 3px solid #45b5a6;
+    outline-offset: 3px;
+}
+
+.management-search {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    border: 1px solid var(--management-line);
+    border-radius: 7px;
+    background: #fff;
+    padding: 0 14px;
+    color: var(--management-muted);
+    margin-bottom: 24px;
+}
+
+.management-search input {
+    padding: 12px 0;
+    width: 100%;
+    background: transparent;
+    border: 0;
+    color: var(--management-ink);
+    min-width: 0;
+}
+
+.management-search span {
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.management-search input::placeholder {
+    color: #96a2b5;
+}
+
+.management-card {
+    background: #fff;
+    border: 1px solid var(--management-line);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.management-card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 22px;
+}
+
+.management-card h2, .management-dialog h2 {
+    font-size: 16px;
+    font-weight: 650;
+    color: #151c23;
+    margin: 0;
+}
+
+.management-muted {
+    color: var(--management-muted);
+    font-size: 12px;
+}
+
+/* A deslocação horizontal preserva a leitura das tabelas em ecrãs pequenos. */
+.management-table-scroll {
+    overflow-x: auto;
+}
+
+.management-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 13px;
+}
+
+.management-table th {
+    background: #f5f7fa;
+    color: var(--management-muted);
+    font-weight: 550;
+    white-space: nowrap;
+}
+
+.management-table :is(th, td) {
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--management-line);
+}
+
+.management-table td {
+    min-width: 100px;
+    overflow-wrap: anywhere;
+}
+
+.management-table tr:last-child td {
+    border-bottom: 0;
+}
+
+.management-table a, .management-back {
+    color: var(--management-green);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.management-table a:hover, .management-back:hover {
+    text-decoration: underline;
+}
+
+.management-table small {
+    display: block;
+    color: var(--management-muted);
+    margin-top: 3px;
+    font-size: 11px;
+}
+
+.management-align-right {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.management-badge {
+    display: inline-flex;
+    border-radius: 5px;
+    padding: 3px 9px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.management-badge.is-active {
+    background: #e3f3ef;
+    color: #13796f;
+}
+
+.management-badge.is-inactive {
+    background: #f0f2f5;
+    color: #62728a;
+}
+
+.management-empty {
+    text-align: center;
+    padding: 54px 24px !important;
+}
+
+.management-empty strong {
+    font-size: 16px;
+}
+
+.management-empty p {
+    margin: 8px 0 20px;
+    color: var(--management-muted);
+}
+
+.management-pagination {
+    padding: 18px 22px;
+    border-top: 1px solid var(--management-line);
+}
+
+/* Os controlos de paginação passam para duas linhas quando o espaço é reduzido. */
+.management-pagination-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    font-size: 12px;
+    color: var(--management-muted);
+}
+
+.management-pagination-controls > div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.management-back {
+    display: inline-block;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.management-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin: 28px 0;
+}
+
+.management-stat {
+    padding: 22px;
+    display: grid;
+    gap: 8px;
+}
+
+.management-stat > span {
+    color: var(--management-muted);
+    font-size: 12px;
+}
+
+.management-stat strong {
+    font-size: 23px;
+    font-weight: 650;
+    letter-spacing: -.02em;
+}
+
+.management-stat small {
+    color: var(--management-muted);
+    font-size: 11px;
+}
+
+.management-tabs {
+    display: flex;
+    border-bottom: 1px solid var(--management-line);
+    margin-bottom: 24px;
+}
+
+.management-tabs .is-current {
+    padding: 12px 18px;
+    color: var(--management-green);
+    border-bottom: 2px solid var(--management-green);
+    font-weight: 600;
+}
+
+.management-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.management-detail {
+    padding: 24px;
+}
+
+.management-detail h2 {
+    margin-bottom: 22px;
+}
+
+.management-detail dt {
+    font-size: 11px;
+    color: var(--management-muted);
+    margin-bottom: 5px;
+}
+
+.management-detail dd {
+    margin: 0 0 20px;
+    font-weight: 550;
+    overflow-wrap: anywhere;
+}
+
+.management-detail dd:last-child {
+    margin-bottom: 0;
+}
+
+.management-address {
+    white-space: pre-line;
+}
+
+.management-notice {
+    padding: 14px 18px;
+    margin-bottom: 24px;
+    background: #e3f3ef;
+    border-left: 3px solid var(--management-green);
+    color: #21564e;
+    border-radius: 5px;
+}
+
+/* O diálogo nativo gere o foco; o fundo escurecido destaca o formulário de edição. */
+.management-dialog {
+    margin: auto;
+    border: 1px solid var(--management-line);
+    border-radius: 13px;
+    width: min(660px, calc(100vw - 32px));
+    max-height: calc(100dvh - 40px);
+    overflow-y: auto;
+    padding: 28px;
+    color: var(--management-ink);
+    background: #fff;
+    box-shadow: 0 24px 80px #10223426;
+}
+
+.management-dialog::backdrop {
+    background: #0e1c2b75;
+}
+
+.management-dialog-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 10px;
+}
+
+.management-icon-button {
+    display: grid;
+    place-items: center;
+    padding: 5px;
+    border-radius: 4px;
+    color: var(--management-muted);
+    cursor: pointer;
+}
+
+.management-icon-button:hover {
+    background: #edf2f7;
+}
+
+.management-form-hint {
+    color: var(--management-muted);
+    font-size: 11px;
+    margin: 0 0 22px;
+}
+
+.management-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.management-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.management-field.is-wide {
+    grid-column: 1 / -1;
+}
+
+.management-field label {
+    color: var(--management-muted);
+    font-size: 11px;
+}
+
+.management-field :is(input, select, textarea) {
+    border: 1px solid var(--management-line);
+    background: #fff;
+    border-radius: 6px;
+    padding: 9px 11px;
+    width: 100%;
+    color: var(--management-ink);
+    font-size: 13px;
+    min-height: 39px;
+}
+
+.management-field textarea {
+    resize: vertical;
+}
+
+.management-field [aria-invalid="true"] {
+    border-color: #b83e46;
+}
+
+.management-error {
+    color: #b83e46;
+    font-size: 11px;
+}
+
+.management-dialog-actions {
+    margin-top: 26px;
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.management-menu-button, .management-menu-overlay {
+    display: none;
+}
+
+/* Em telemóvel, o menu sobrepõe-se ao conteúdo e os formulários usam uma coluna. */
+@media (max-width: 900px) {
+    .management-sidebar {
+        transform: translateX(-100%);
+        transition: transform .18s ease;
+    }
+
+    .management-sidebar.is-open {
+        transform: translateX(0);
+    }
+
+    .management-workspace {
+        margin-left: 0;
+    }
+
+    .management-menu-button {
+        display: inline-flex;
+        cursor: pointer;
+    }
+
+    .management-menu-overlay {
+        display: block;
+        position: fixed;
+        inset: 0;
+        z-index: 19;
+        background: #0e1c2b75;
+    }
+
+    .management-topbar {
+        height: 64px;
+        padding: 0 22px;
+    }
+
+    .management-content {
+        padding: 26px 22px 48px;
+    }
+}
+
+@media (max-width: 600px) {
+    .management-topbar-label {
+        display: none;
+    }
+
+    .management-page-heading {
+        align-items: flex-start;
+    }
+
+    .management-page-heading h1 {
+        font-size: 25px;
+    }
+
+    .management-page-heading p {
+        font-size: 12px;
+    }
+
+    .management-stats, .management-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .management-stats {
+        gap: 12px;
+    }
+
+    .management-stat {
+        padding: 16px 20px;
+    }
+
+    .management-stat strong {
+        font-size: 21px;
+    }
+
+    .management-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .management-dialog {
+        padding: 22px;
+    }
+
+    .management-dialog-actions {
+        flex-wrap: wrap;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .management-sidebar {
+        transition: none;
+    }
+}
+
+/* O Flux reutiliza as cores da gestão, mantendo os componentes nativos do starter kit. */
+.management-body {
+    --color-accent: var(--management-green);
+    --color-accent-content: var(--management-green);
+    --color-accent-foreground: #fff;
+}
+
+.management-text-link {
+    color: var(--management-green);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.management-text-link:hover {
+    text-decoration: underline;
+}
+
+/* Os separadores são botões acessíveis e podem deslocar-se lateralmente em telemóvel. */
+.management-tabs {
+    overflow-x: auto;
+}
+
+.management-tabs > :is(button, a) {
+    padding: 12px 18px;
+    border-bottom: 2px solid transparent;
+    color: var(--management-muted);
+    text-decoration: none;
+    cursor: pointer;
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.management-tabs > :is(button, a):hover {
+    color: var(--management-green);
+}
+
+.management-service-filters,
+.management-infrastructure-filters {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(180px, 260px);
+    align-items: start;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.management-service-filters .management-search,
+.management-infrastructure-filters .management-search {
+    margin-bottom: 0;
+}
+
+.management-service-filters select,
+.management-infrastructure-filters select {
+    min-height: 47px;
+}
+
+/* O modal conserva a gestão de foco e os erros do Flux, com as medidas da referência visual. */
+.management-service-dialog,
+.management-record-dialog {
+    width: min(760px, calc(100vw - 32px));
+    max-width: calc(100vw - 32px);
+    max-height: calc(100dvh - 40px);
+    margin: auto;
+    padding: 28px;
+    overflow-y: auto;
+    border: 1px solid var(--management-line);
+    border-radius: 13px;
+    color: var(--management-ink);
+    background: #fff;
+}
+
+.management-service-dialog::backdrop,
+.management-record-dialog::backdrop {
+    background: #0e1c2b75;
+}
+
+.management-form-notice {
+    margin-top: 20px;
+    margin-bottom: 0;
+    font-size: 12px;
+}
+
+.management-service-notes {
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .management-service-filters,
+    .management-infrastructure-filters {
+        grid-template-columns: 1fr;
+    }
+
+    .management-service-dialog,
+    .management-record-dialog {
+        padding: 22px;
+    }
+}
+
+/* As fichas técnicas podem apresentar hostnames e endereços IPv6 extensos. */
+.management-stat strong,
+.management-address {
+    overflow-wrap: anywhere;
+}
+
+.management-inventory-section {
+    margin-top: 20px;
+}
+
+/* Os menus adicionais mantêm a navegação acessível em ecrãs com pouca altura. */
+.management-sidebar {
+    overflow-y: auto;
+}
+
+.management-nav-heading:not(:first-child) {
+    margin-top: 26px;
+}
+
+.management-tabs > button {
+    padding: 12px 18px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.management-tabs {
+    overflow-x: auto;
+}
+
+/* As secções financeiras reutilizam as cores e o espaçamento do restante projeto. */
+.management-badge.is-warning {
+    background: #fff2df;
+    color: #a45b0e;
+}
+
+.management-spaced {
+    margin-top: 24px;
+}
+
+.management-month {
+    max-width: 360px;
+}
+
+.management-settings-form {
+    display: grid;
+    gap: 24px;
+}
+
+.management-page-heading {
+    flex-wrap: wrap;
+}
+
+/* Os rótulos pertencem à apresentação móvel; no computador continuam a ser usados os cabeçalhos. */
+.management-cell-label,
+.management-menu-close {
+    display: none;
+}
+
+.management-cell-value {
+    min-width: 0;
+}
+
+/* O menu móvel tem fecho próprio, espaço para a área segura e deslocação independente. */
+@media (max-width: 900px) {
+    .management-sidebar {
+        width: min(300px, calc(100vw - 48px));
+        padding: 22px 16px max(24px, env(safe-area-inset-bottom));
+        overscroll-behavior-y: contain;
+    }
+
+    .management-menu-close {
+        display: grid;
+        place-items: center;
+        align-self: flex-end;
+        width: 44px;
+        height: 44px;
+        flex-shrink: 0;
+        margin: -8px -4px 8px 0;
+        border-radius: 7px;
+        cursor: pointer;
+    }
+
+    .management-menu-close:hover {
+        background: #304d67;
+    }
+
+    .management-brand {
+        margin-bottom: 30px;
+    }
+
+    .management-menu-button {
+        display: grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+        flex-shrink: 0;
+        margin-left: -10px;
+    }
+
+    .management-topbar {
+        position: sticky;
+        top: 0;
+        z-index: 15;
+    }
+
+    .management-topbar > span:first-of-type {
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+}
+
+/* Cada linha torna-se um cartão com campos identificados, sem perder colunas ou ações. */
+@media (max-width: 767px) {
+    .management-responsive-table,
+    .management-responsive-table tbody {
+        display: block;
+        width: 100%;
+    }
+
+    /* Os cabeçalhos permanecem disponíveis para tecnologias de apoio. */
+    .management-responsive-table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+
+    .management-responsive-table tbody > tr {
+        display: block;
+        padding: 12px 16px;
+        border-bottom: 1px solid var(--management-line);
+    }
+
+    .management-responsive-table tbody > tr:last-child {
+        border-bottom: 0;
+    }
+
+    .management-responsive-table tbody td {
+        display: grid;
+        grid-template-columns: minmax(88px, 36%) minmax(0, 1fr);
+        align-items: baseline;
+        gap: 12px;
+        min-width: 0;
+        padding: 7px 0;
+        border: 0;
+        text-align: left;
+        white-space: normal;
+    }
+
+    .management-responsive-table .management-cell-label {
+        display: block;
+        color: var(--management-muted);
+        font-size: 12px;
+        font-weight: 500;
+        overflow-wrap: anywhere;
+    }
+
+    .management-responsive-table .management-cell-value {
+        overflow-wrap: anywhere;
+    }
+
+    .management-responsive-table tbody td:first-child .management-cell-value {
+        font-weight: 600;
+    }
+
+    .management-responsive-table .management-badge {
+        max-width: 100%;
+        white-space: normal;
+    }
+
+    .management-responsive-table tbody td.management-empty {
+        display: block;
+        padding: 24px 0 !important;
+        text-align: center;
+    }
+
+    .management-responsive-table .management-cell-value > .management-button {
+        width: 100%;
+        white-space: normal;
+    }
+
+    .management-table-scroll:has(.management-responsive-table) {
+        overflow-x: visible;
+    }
+}
+
+/* Controlos de toque e texto de 16 px evitam alvos pequenos e o zoom automático dos campos no iPhone. */
+@media (max-width: 600px) {
+    .management-topbar {
+        padding-right: max(16px, env(safe-area-inset-right));
+        padding-left: max(16px, env(safe-area-inset-left));
+    }
+
+    .management-content {
+        padding: 22px max(16px, env(safe-area-inset-right)) max(32px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+    }
+
+    .management-page-heading {
+        gap: 16px;
+        margin-bottom: 20px;
+    }
+
+    .management-page-heading > div {
+        width: 100%;
+    }
+
+    .management-page-heading > .management-button {
+        width: 100%;
+    }
+
+    .management-card-heading {
+        flex-wrap: wrap;
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .management-card-heading > .management-button {
+        width: 100%;
+    }
+
+    .management-detail {
+        padding: 18px 16px;
+    }
+
+    .management-detail .management-card-heading {
+        padding: 0 0 16px;
+    }
+
+    .management-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin: 20px 0;
+    }
+
+    .management-stat {
+        padding: 16px;
+        gap: 6px;
+    }
+
+    .management-stat:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+    }
+
+    .management-stat strong {
+        font-size: 21px;
+    }
+
+    .management-button,
+    .management-icon-button,
+    .management-tabs > :is(button, a),
+    .management-account a,
+    .management-account button {
+        min-height: 44px;
+    }
+
+    .management-icon-button {
+        min-width: 44px;
+    }
+
+    .management-field :is(input, select, textarea),
+    .management-search input {
+        min-height: 44px;
+        font-size: 16px;
+    }
+
+    .management-search {
+        flex-wrap: wrap;
+        gap: 0 10px;
+    }
+
+    .management-search input {
+        flex: 1;
+        width: 0;
+    }
+
+    .management-search > span {
+        padding-bottom: 10px;
+    }
+
+    .management-field label {
+        font-size: 13px;
+    }
+
+    .management-tabs {
+        margin-bottom: 20px;
+        scrollbar-width: thin;
+        overscroll-behavior-x: contain;
+    }
+
+    .management-tabs > :is(button, a) {
+        padding: 12px 14px;
+    }
+
+    .management-pagination {
+        padding: 16px;
+    }
+
+    .management-pagination-controls > div {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    /* Os formulários abrem junto à base e conservam a deslocação quando o teclado ocupa o ecrã. */
+    .management-dialog,
+    .management-service-dialog,
+    .management-record-dialog {
+        width: 100%;
+        max-width: 100%;
+        max-height: calc(100dvh - 16px);
+        margin: auto 0 0;
+        padding: 20px max(16px, env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+        border-radius: 18px 18px 0 0;
+        overscroll-behavior-y: contain;
+    }
+
+    .management-dialog-actions {
+        position: sticky;
+        bottom: 0;
+        flex-direction: column-reverse;
+        padding-top: 12px;
+        background: #fff;
+        z-index: 1;
+    }
+
+    .management-dialog-actions > :is(button, a) {
+        width: 100%;
+        min-height: 44px;
+    }
+}
+
+/* O logótipo oficial conserva a legibilidade e as proporções na navegação. */
+.management-brand-logo {
+    display: block;
+    width: 154px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
